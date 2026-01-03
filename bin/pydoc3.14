@@ -1,0 +1,5 @@
+#!/data/data/com.termux/files/usr/local/bin/python3.14t
+
+import pydoc
+if __name__ == '__main__':
+    pydoc.cli()
